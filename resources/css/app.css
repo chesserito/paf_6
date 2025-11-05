@@ -1,0 +1,48 @@
+/* Global styles */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Light mode styles */
+:root {
+    --color-bg-light: #f4f4f4;
+    --color-text-dark: #000;
+    --color-header-bg: #2d3748; /* Fondo oscuro, no negro */
+    --color-footer-bg: #2d3748; /* Fondo oscuro, no negro */
+    --color-text-light: #ffffff;
+    --color-primary: #4299e1; /* Color primario */
+    --color-primary-dark: #3182ce; /* Versión más oscura para hover */
+}
+
+/* Apply these variables globally */
+body {
+    background-color: var(--color-bg-light);
+    color: var(--color-text-dark);
+}
+
+.header, .footer {
+    background-color: var(--color-header-bg); /* Fondo oscuro consistente */
+    color: var(--color-text-light); /* Texto blanco */
+}
+
+/* Modificar el contenido del body (secciones) */
+body {
+    @apply bg-gray-100 text-gray-900; /* Fondo gris claro y texto gris oscuro */
+    font-family: 'Nunito', sans-serif;
+}
+
+/* Enfocado para facilitar la lectura */
+.header, .footer {
+    @apply bg-gray-800 text-white; /* Fondo gris oscuro, texto blanco */
+}
+
+/* Estilos adicionales */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+a:hover {
+    color: var(--color-primary-dark);
+    text-decoration: underline;
+}
